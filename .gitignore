@@ -2,3 +2,8 @@ backend/.env
 backend/venv/
 backend/__pycache/
 mcp-frontend/node_modules/
+
+git init 
+git add .
+git commit -m "message"
+git push -u origin main
